@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* ============================================================
+   FXO — design tokens. Aspect sobru, de terminal financiar.
+   Editezi culorile DOAR aici.
+   ============================================================ */
+@theme {
+  --color-bg: #0a0e14;         /* fundal principal */
+  --color-surface: #121823;    /* carduri / panouri */
+  --color-line: #1e2733;       /* borduri, divider-e */
+  --color-text: #e6edf3;       /* text principal */
+  --color-muted: #7d8da1;      /* text secundar */
+  --color-accent: #4da3ff;     /* accent (albastru rece) */
+  --color-up: #2ecc8f;         /* verde = plus */
+  --color-down: #ff5c70;       /* roșu = minus */
+  --color-warn: #f5b942;       /* galben = atenție */
+
+  --font-mono: ui-monospace, "SF Mono", "Menlo", "Consolas", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-geist), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
