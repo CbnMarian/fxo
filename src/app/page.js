@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { sma } from "@/lib/indicators";
 import { analyze } from "@/lib/analysis";
 import {
@@ -119,6 +120,9 @@ export default function Dashboard() {
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">FXO</h1>
           <p className="text-xs text-[color:var(--color-muted)]">panou intern · paper trading · bani virtuali · scop educativ</p>
+          <Link href="/academie" className="inline-block mt-2 text-sm text-[color:var(--color-accent)] hover:underline">
+            📚 Academie · învață de la zero →
+          </Link>
         </div>
         {state && (
           <div className="text-right mono">
